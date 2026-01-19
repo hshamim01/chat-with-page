@@ -1,0 +1,32 @@
+[project]
+name = "chat-with-page"
+version = "0.1.0"
+description = "chat with any web page"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.49.0",
+    "autogen-agentchat>=0.4.9.2",
+    "autogen-ext[grpc,mcp,ollama,openai]>=0.4.9.2",
+    "bs4>=0.0.2",
+    "gradio>=5.22.0",
+    "httpx>=0.28.1",
+    "ipykernel>=7.1.0",
+    "ipywidgets>=8.1.5",
+    "jina>=3.8.2",
+    "lxml>=5.3.1",
+    "openai>=1.68.2",
+    "openai-agents>=0.0.15",
+    "psutil>=7.0.0",
+    "pypdf>=5.4.0",
+    "pypdf2>=3.0.1",
+    "python-dotenv>=1.0.1",
+    "requests>=2.32.3",
+    "semantic-kernel>=1.25.0",
+    "sendgrid>=6.11.0",
+    "setuptools>=78.1.0",
+    "smithery>=0.1.0",
+    "speedtest-cli>=2.1.3",
+    "wikipedia>=1.4.0",
+]
+
